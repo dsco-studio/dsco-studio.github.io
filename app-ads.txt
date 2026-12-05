@@ -1,0 +1,4 @@
+# D&S Co. app-ads.txt
+# AdMob hesabi acildiktan sonra asagidaki satirin basindaki # isareti kaldirilip
+# pub-XXXXXXXXXXXXXXXX kismi kendi yayinci kimliginle degistirilecek.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
