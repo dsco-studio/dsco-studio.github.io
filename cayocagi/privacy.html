@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<title>Çay Ocağı – Gizlilik Politikası / Privacy Policy</title>
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7eedc;color:#3b2416;line-height:1.6}
+  header{background:#17302a;color:#f7eedc;padding:28px 20px;text-align:center}
+  header h1{margin:0;font-size:28px;letter-spacing:.5px}
+  header p{margin:6px 0 0;opacity:.8}
+  main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
+  .lang{display:flex;gap:8px;justify-content:center;margin:0 0 20px}
+  .lang a{padding:6px 14px;border-radius:999px;background:#e8d9bc;color:#3b2416;text-decoration:none;font-weight:600}
+  .lang a.on{background:#b8341e;color:#fff}
+  h2{color:#7e1f12;margin-top:28px}
+  section[hidden]{display:none}
+  footer{text-align:center;font-size:14px;opacity:.7;padding:20px}
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt="" width="84" height="84" style="border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.4);display:block;margin:0 auto 10px"><h1>Çay Ocağı</h1><p>D&amp;S Co.</p></header>
+<main>
+<div class="lang"><a href="?lang=tr" id="btr">Türkçe</a><a href="?lang=en" id="ben">English</a></div>
+
+<section id="tr">
+<h2>Gizlilik Politikası</h2>
+<p><em>Son güncelleme: 7 Aralık 2026</em></p>
+<p>Bu politika, D&amp;S Co. (Serkan Karahan) tarafından geliştirilen <strong>Çay Ocağı</strong> mobil oyunu için geçerlidir.</p>
+<h3>Topladığımız veriler</h3>
+<p>Çay Ocağı <strong>hiçbir kişisel veri toplamaz</strong>. Oyunda hesap, kayıt, reklam, analiz veya izleme aracı yoktur ve hiçbir veri sunucularımıza ya da üçüncü taraflara gönderilmez.</p>
+<h3>Cihazda saklanan bilgiler</h3>
+<p>Oyun ilerlemeniz (ulaştığınız bölüm, şeker sayısı) ve ayarlarınız (ses, titreşim, dil) yalnızca cihazınızda saklanır. Oyunu sildiğinizde bu bilgiler de silinir.</p>
+<h3>Çocuklar</h3>
+<p>Oyun her yaştan oyuncuya uygundur ve hiçbir yaş grubundan veri toplamaz.</p>
+<h3>Değişiklikler</h3>
+<p>İleride reklam veya uygulama içi satın alma gibi özellikler eklenirse bu sayfa güncellenecek ve oyunda bilgilendirme yapılacaktır.</p>
+<h3>İletişim</h3>
+<p>Sorularınız için: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
+</section>
+
+<section id="en" hidden>
+<h2>Privacy Policy</h2>
+<p><em>Last updated: December 7, 2026</em></p>
+<p>This policy applies to the mobile game <strong>Çay Ocağı</strong> (Tea Sort Puzzle) developed by D&amp;S Co. (Serkan Karahan).</p>
+<h3>Data we collect</h3>
+<p>Çay Ocağı <strong>does not collect any personal data</strong>. The game has no accounts, sign-up, ads, analytics or tracking, and no data is sent to our servers or to third parties.</p>
+<h3>Data stored on your device</h3>
+<p>Your game progress (current level, sugar balance) and settings (sound, haptics, language) are stored only on your device and are removed when you delete the game.</p>
+<h3>Children</h3>
+<p>The game is suitable for all ages and does not collect data from any age group.</p>
+<h3>Changes</h3>
+<p>If features such as ads or in-app purchases are added in the future, this page will be updated and players will be informed in the game.</p>
+<h3>Contact</h3>
+<p>Questions: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
+</section>
+</main>
+<footer>© 2026 D&amp;S Co.</footer>
+<script>
+  var en = new URLSearchParams(location.search).get('lang') === 'en' || (!location.search && (navigator.language||'').toLowerCase().indexOf('tr') !== 0);
+  document.getElementById('tr').hidden = en; document.getElementById('en').hidden = !en;
+  document.getElementById(en ? 'ben' : 'btr').className = 'on';
+</script>
+</body>
+</html>
