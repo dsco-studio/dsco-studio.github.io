@@ -3,93 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="icon.png">
-<title>Çay Ocağı – Gizlilik Politikası / Privacy Policy</title>
+<title>Gizlilik Politikası · Privacy Policy — Dedemin Deposu</title>
+<link rel="icon" href="img/favicon.png">
+<meta name="description" content="Dedemin Deposu gizlilik politikası / privacy policy — D&S Co.">
 <style>
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7eedc;color:#3b2416;line-height:1.6}
-  header{background:#17302a;color:#f7eedc;padding:28px 20px;text-align:center}
-  header h1{margin:0;font-size:28px;letter-spacing:.5px}
-  header p{margin:6px 0 0;opacity:.8}
-  main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
-  .lang{display:flex;gap:8px;justify-content:center;margin:0 0 20px}
-  .lang a{padding:6px 14px;border-radius:999px;background:#e8d9bc;color:#3b2416;text-decoration:none;font-weight:600}
-  .lang a.on{background:#b8341e;color:#fff}
-  h2{color:#7e1f12;margin-top:28px}
-  section[hidden]{display:none}
-  ul{padding-left:20px}
-  footer{text-align:center;font-size:14px;opacity:.7;padding:20px}
+  :root {
+    --walnut: #2B1D14; --panel: #4A3122; --cream: #F6EBD9; --cream-dark: #E9DABF;
+    --copper: #C7773A; --copper-dark: #8A4A1F; --gold: #F2B53A; --ink: #3A271B; --ink-soft: #6E5A45;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--walnut); color: var(--ink);
+    font: 17px/1.65 "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  header { padding: 40px 20px 28px; text-align: center; color: var(--cream); }
+  header .studio { color: var(--gold); letter-spacing: .14em; font-size: 13px; font-weight: 800; text-transform: uppercase; }
+  header h1 { margin: 10px 0 6px; font-size: clamp(26px, 5vw, 38px); line-height: 1.2; }
+  header p { margin: 0; color: var(--cream-dark); opacity: .85; }
+  .lang { display: inline-flex; margin-top: 22px; background: var(--panel); border-radius: 999px; padding: 4px; }
+  .lang button {
+    border: 0; background: transparent; color: var(--cream); font: inherit; font-weight: 800;
+    padding: 8px 20px; border-radius: 999px; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: var(--copper); color: #fff; }
+  main {
+    max-width: 760px; margin: 0 auto 48px; background: var(--cream); border-radius: 22px;
+    padding: clamp(22px, 5vw, 48px); box-shadow: 0 10px 0 #C7B08C;
+  }
+  h2 { color: var(--copper-dark); font-size: 21px; margin: 32px 0 8px; }
+  h2:first-of-type { margin-top: 0; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .muted { color: var(--ink-soft); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--cream-dark); }
+  th { color: var(--copper-dark); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+  a { color: var(--copper-dark); }
+  .contact { background: #fff8ec; border-radius: 14px; padding: 14px 18px; margin-top: 10px; }
+  footer { text-align: center; color: var(--cream-dark); opacity: .7; font-size: 14px; padding: 0 20px 40px; }
+  [data-lang] { display: none; }
+  body.tr [data-lang="tr"], body.en [data-lang="en"] { display: block; }
+  @media (max-width: 560px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: 4px 0; } tr { border-bottom: 1px solid var(--cream-dark); padding: 10px 0; } }
 </style>
 </head>
-<body>
-<header><img src="icon.png" alt="" width="84" height="84" style="border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.4);display:block;margin:0 auto 10px"><h1>Çay Ocağı</h1><p>D&amp;S Co.</p></header>
+<body class="tr">
+<header>
+  <div class="studio">D&amp;S Co.</div>
+  <h1><span data-lang="tr">Dedemin Deposu · Gizlilik Politikası</span><span data-lang="en">Dedemin Deposu · Privacy Policy</span></h1>
+  <p><span data-lang="tr">Son güncelleme: 5 Aralık 2026</span><span data-lang="en">Last updated: December 5, 2026</span></p>
+  <div class="lang" role="group" aria-label="Dil / Language">
+    <button type="button" data-set="tr" aria-pressed="true">Türkçe</button>
+    <button type="button" data-set="en" aria-pressed="false">English</button>
+  </div>
+</header>
+
 <main>
-<div class="lang"><a href="?lang=tr" id="btr">Türkçe</a><a href="?lang=en" id="ben">English</a></div>
+<!-- ======================= TÜRKÇE ======================= -->
+<div data-lang="tr">
+  <p>Bu politika, D&amp;S Co. tarafından geliştirilen <strong>Dedemin Deposu</strong> mobil oyununun ("oyun") hangi bilgileri topladığını, bunları nasıl kullandığını ve hangi seçeneklere sahip olduğunu açıklar. Oyunu oynamak için hesap açmanız, adınızı ya da e-posta adresinizi vermeniz gerekmez.</p>
 
-<section id="tr">
-<h2>Gizlilik Politikası</h2>
-<p><em>Son güncelleme: 7 Aralık 2026</em></p>
-<p>Bu politika, D&amp;S Co. (Serkan Karahan) tarafından geliştirilen <strong>Çay Ocağı</strong> mobil oyunu için geçerlidir.</p>
-<h3>Özet</h3>
-<p>Çay Ocağı'nda hesap, kayıt veya kendi sunucumuz yoktur. Oyun ücretsizdir ve <strong>reklam</strong> gösterir. Reklamlar Google AdMob tarafından sunulur; bu nedenle aşağıda açıklanan bazı cihaz bilgileri Google'a iletilir. Biz (D&amp;S Co.) bu verileri toplamaz, saklamaz veya satmayız.</p>
-<h3>Reklamlar (Google AdMob)</h3>
-<p>Oyunda iki tür reklam vardır: isteğe bağlı <strong>ödüllü reklamlar</strong> (yalnızca siz izlemeyi seçerseniz; karşılığında ek bardak, ipucu veya çift ödül) ve Bölüm 10'dan sonra birkaç bölümde bir çıkan <strong>bölüm arası reklamlar</strong>. Reklam içerikleri "herkese uygun" (G) düzeyle sınırlandırılmıştır.</p>
-<p>Reklam göstermek, sahtekarlığı önlemek ve reklam performansını ölçmek için Google; reklam kimliği (Android Reklam Kimliği / iOS IDFA, izin verdiyseniz), IP adresi ve buna dayalı yaklaşık konum, cihaz ve işletim sistemi bilgileri ile reklam etkileşimleri gibi verileri toplayabilir. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google iş ortağı sitelerindeki veri kullanımı</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
-<h3>Onay ve tercihleriniz</h3>
-<ul>
-<li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> Oyun ilk açılışta Google'ın onay penceresini gösterir. Kişiselleştirilmiş reklamlara onay verip vermemek size kalmıştır; tercihinizi istediğiniz zaman <em>Ayarlar → Reklam gizliliği</em> bölümünden değiştirebilirsiniz.</li>
-<li><strong>iOS:</strong> Reklam kimliğinizin kullanılması için Apple'ın "Uygulama İzleme Şeffaflığı" izni istenir. İzin vermezseniz reklamlar yine gösterilir ancak kişiselleştirilmez. Bu izni iOS Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirebilirsiniz.</li>
-<li><strong>Android:</strong> Reklam kimliğinizi cihaz Ayarlar → Google → Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz.</li>
-<li>Bölüm arası reklamları tamamen kapatmak için oyundaki <strong>"Reklamları kaldır"</strong> satın alımını kullanabilirsiniz.</li>
-</ul>
-<h3>Uygulama içi satın alma</h3>
-<p>"Reklamları kaldır" satın alımı tamamen Apple App Store veya Google Play üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz; yalnızca mağazanın bildirdiği satın alma sonucu cihazınızda saklanır. Satın alımı başka bir cihazda <em>Ayarlar → Alımları geri yükle</em> ile geri yükleyebilirsiniz.</p>
-<h3>Cihazda saklanan bilgiler</h3>
-<p>Oyun ilerlemeniz (bölüm, şeker, yıldızlar, koleksiyon) ve ayarlarınız (ses, titreşim, dil) cihazınızda saklanır. iOS'ta iCloud açıksa ilerlemeniz kendi iCloud hesabınızda (Apple tarafından) yedeklenir; bu veriye biz erişemeyiz.</p>
-<h3>Game Center ve bildirimler</h3>
-<p>iOS'ta Game Center'a giriş yaptıysanız skorlarınız ve başarımlarınız Apple tarafından işlenir. Günlük hatırlatma, yalnızca izin verirseniz cihazınızda yerel olarak planlanır; hiçbir sunucuya veri gönderilmez.</p>
-<h3>Çocuklar</h3>
-<p>Oyun her yaştan oyuncunun oynayabileceği bir bulmacadır ancak özellikle 13 yaş altı çocuklara yönelik değildir. 13 yaş altı çocukların kişisel verilerini bilerek toplamayız; reklamlar "herkese uygun" içerikle sınırlıdır.</p>
-<h3>Değişiklikler</h3>
-<p>Bu politika değişirse güncel hâli bu sayfada yayımlanır.</p>
-<h3>İletişim</h3>
-<p>Sorularınız için: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
-</section>
+  <h2>1. Cihazınızda saklanan bilgiler</h2>
+  <p>Oyun ilerlemeniz (temizlenen halılar, coin'ler, aletler, ayarlar, dil tercihi) yalnızca cihazınızda saklanır. Oyunu sildiğinizde bu bilgiler de silinir.</p>
 
-<section id="en" hidden>
-<h2>Privacy Policy</h2>
-<p><em>Last updated: December 7, 2026</em></p>
-<p>This policy applies to the mobile game <strong>Çay Ocağı</strong> (Tea Sort Puzzle) developed by D&amp;S Co. (Serkan Karahan).</p>
-<h3>Summary</h3>
-<p>Çay Ocağı has no accounts, sign-up or servers of its own. The game is free and shows <strong>ads</strong>. Ads are served by Google AdMob, so some device information described below is sent to Google. We (D&amp;S Co.) do not collect, store or sell this data.</p>
-<h3>Ads (Google AdMob)</h3>
-<p>The game has two kinds of ads: optional <strong>rewarded ads</strong> (only if you choose to watch one, for an extra glass, a hint or a doubled reward) and <strong>interstitial ads</strong> shown every few levels after level 10. Ad content is limited to the "general audiences" (G) rating.</p>
-<p>To show ads, prevent fraud and measure ad performance, Google may collect data such as the advertising ID (Android Advertising ID / iOS IDFA, if you allow it), IP address and approximate location derived from it, device and operating system information, and ad interactions. Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<h3>Consent and your choices</h3>
-<ul>
-<li><strong>EEA, UK and Switzerland:</strong> The game shows Google's consent form on first launch. You decide whether to allow personalised ads, and you can change your choice at any time in <em>Settings → Ad privacy</em>.</li>
-<li><strong>iOS:</strong> Apple's App Tracking Transparency permission is requested before your advertising ID is used. If you decline, ads are still shown but are not personalised. You can change this in iOS Settings → Privacy &amp; Security → Tracking.</li>
-<li><strong>Android:</strong> You can reset or delete your advertising ID in device Settings → Google → Ads.</li>
-<li>You can turn off interstitial ads completely with the in-game <strong>"Remove ads"</strong> purchase.</li>
-</ul>
-<h3>In-app purchase</h3>
-<p>The "Remove ads" purchase is handled entirely by the Apple App Store or Google Play. We never see your payment details; only the purchase result reported by the store is stored on your device. You can restore it on another device via <em>Settings → Restore purchases</em>.</p>
-<h3>Data stored on your device</h3>
-<p>Your progress (level, sugar, stars, collection) and settings (sound, haptics, language) are stored on your device. On iOS, if iCloud is enabled, your progress is backed up to your own iCloud account (by Apple); we cannot access it.</p>
-<h3>Game Center and notifications</h3>
-<p>On iOS, if you are signed in to Game Center, your scores and achievements are processed by Apple. The daily reminder is scheduled locally on your device only if you allow notifications; no data is sent to any server.</p>
-<h3>Children</h3>
-<p>The game is a puzzle suitable for players of all ages but is not directed specifically at children under 13. We do not knowingly collect personal data from children under 13, and ads are limited to general-audience content.</p>
-<h3>Changes</h3>
-<p>If this policy changes, the updated version will be published on this page.</p>
-<h3>Contact</h3>
-<p>Questions: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
-</section>
+  <h2>2. Üçüncü taraf hizmetler</h2>
+  <p>Oyun, aşağıdaki hizmetleri kullanır. Bu hizmetler, kendi gizlilik politikalarına göre bazı cihaz bilgilerini işleyebilir.</p>
+  <table>
+    <thead><tr><th>Hizmet</th><th>Amaç</th><th>İşlenebilecek bilgiler</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google AdMob</strong></td><td>Reklam göstermek (isteğe bağlı ödüllü reklamlar ve ara reklamlar)</td><td>Reklam kimliği, IP adresi, cihaz ve uygulama bilgileri, reklam etkileşimleri</td></tr>
+      <tr><td><strong>Unity Analytics</strong></td><td>Oyunun nasıl oynandığını anlayıp geliştirmek</td><td>Rastgele oluşturulmuş oyuncu kimliği, cihaz modeli, işletim sistemi, ülke, oyun içi olaylar (örneğin bitirilen halı ve bölüm)</td></tr>
+      <tr><td><strong>Unity Cloud Save ve Authentication</strong></td><td>İlerlemenizi yedeklemek</td><td>Rastgele oluşturulmuş oyuncu kimliği ve oyun kaydı</td></tr>
+      <tr><td><strong>Google Play / Apple App Store</strong></td><td>Uygulama içi satın almaları işlemek</td><td>Ödeme bilgileriniz yalnızca Google ya da Apple tarafından işlenir; biz kart bilgilerinizi görmeyiz</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">İlgili politikalar: <a href="https://policies.google.com/privacy" rel="noopener">Google</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity</a> · <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a></p>
+
+  <h2>3. Reklamlar ve izin</h2>
+  <p>Reklamlar Google AdMob tarafından gösterilir. Bulunduğunuz bölgede gerekiyorsa oyun, reklamlar kişiselleştirilmeden önce Google'ın izin formu ile onayınızı ister. Onay vermezseniz kişiselleştirilmemiş reklamlar gösterilebilir. Seçiminizi oyunda <em>Ayarlar &gt; Reklam gizlilik seçenekleri</em> bölümünden (gösteriliyorsa) değiştirebilirsiniz. iOS'ta uygulamaların sizi izlemesine izin verip vermemeyi cihaz ayarlarından da yönetebilirsiniz. Ödüllü reklamları izlemek tamamen isteğe bağlıdır. "Reklamları kaldır" satın alındığında ara reklamlar gösterilmez.</p>
+
+  <h2>4. Kullanım verisi (analitik)</h2>
+  <p>Analitik verileri adınızı ya da iletişim bilgilerinizi içermez ve oyunu geliştirmek için kullanılır. <em>Ayarlar &gt; Kullanım verisi</em> seçeneğini kapatarak veri gönderimini istediğiniz zaman durdurabilirsiniz.</p>
+
+  <h2>5. Bilgileri nasıl kullanıyoruz</h2>
+  <ul>
+    <li>Oyunu çalıştırmak ve ilerlemenizi korumak,</li>
+    <li>Reklam göstermek ve satın almaları teslim etmek,</li>
+    <li>Hataları bulmak ve oyunu geliştirmek.</li>
+  </ul>
+  <p>Kişisel bilgilerinizi satmayız.</p>
+
+  <h2>6. Saklama ve silme</h2>
+  <p>Cihazınızdaki veriler oyunu silmenizle silinir. Bulut kaydınızın ya da analitik verilerinizin silinmesini istiyorsanız bize e-posta gönderin. Kim olduğunuzu bilmediğimiz için, oyundaki <em>Ayarlar</em> ekranının altında yazan oyuncu kimliğini (ID) e-postanıza eklemenizi rica ederiz. Talebinizi makul süre içinde yerine getiririz.</p>
+
+  <h2>7. Çocuklar</h2>
+  <p>Oyun her yaştan oyuncunun oynayabileceği şekilde tasarlanmıştır, ancak özel olarak 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamayız. Böyle bir durumu fark ederseniz bize yazın, ilgili bilgileri sileriz.</p>
+
+  <h2>8. Haklarınız</h2>
+  <p>Bulunduğunuz yere göre (örneğin Türkiye'de 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında) verilerinize erişme, düzeltilmesini ya da silinmesini isteme ve işlenmesine itiraz etme haklarınız olabilir. Bu haklarınızı kullanmak için aşağıdaki adresten bize ulaşabilirsiniz.</p>
+
+  <h2>9. Değişiklikler</h2>
+  <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yer alır ve "Son güncelleme" tarihi değişir.</p>
+
+  <h2>10. İletişim</h2>
+  <div class="contact">D&amp;S Co. · Türkiye<br>E-posta: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
+</div>
+
+<!-- ======================= ENGLISH ======================= -->
+<div data-lang="en">
+  <p>This policy explains what information the <strong>Dedemin Deposu</strong> mobile game ("the game"), developed by D&amp;S Co., collects, how it is used, and what choices you have. You don't need to create an account or give us your name or email address to play.</p>
+
+  <h2>1. Information stored on your device</h2>
+  <p>Your game progress (cleaned rugs, coins, tools, settings, language) is stored only on your device. It is deleted when you uninstall the game.</p>
+
+  <h2>2. Third-party services</h2>
+  <p>The game uses the services below. These services may process some device information under their own privacy policies.</p>
+  <table>
+    <thead><tr><th>Service</th><th>Purpose</th><th>Information that may be processed</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Google AdMob</strong></td><td>Showing ads (optional rewarded ads and interstitial ads)</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
+      <tr><td><strong>Unity Analytics</strong></td><td>Understanding how the game is played so we can improve it</td><td>Randomly generated player ID, device model, operating system, country, in-game events (for example rugs and chapters completed)</td></tr>
+      <tr><td><strong>Unity Cloud Save and Authentication</strong></td><td>Backing up your progress</td><td>Randomly generated player ID and your save data</td></tr>
+      <tr><td><strong>Google Play / Apple App Store</strong></td><td>Processing in-app purchases</td><td>Your payment details are processed only by Google or Apple; we never see your card details</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Related policies: <a href="https://policies.google.com/privacy" rel="noopener">Google</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity</a> · <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a></p>
+
+  <h2>3. Ads and consent</h2>
+  <p>Ads are served by Google AdMob. Where required in your region, the game asks for your consent through Google's consent form before ads are personalised. If you don't consent, non-personalised ads may be shown. You can change your choice in the game under <em>Settings &gt; Ad privacy options</em> (when shown). On iOS you can also control whether apps may track you in your device settings. Watching rewarded ads is always optional. Buying "Remove ads" turns off interstitial ads.</p>
+
+  <h2>4. Usage data (analytics)</h2>
+  <p>Analytics data does not include your name or contact details and is used to improve the game. You can stop sending it at any time by turning off <em>Settings &gt; Usage data</em>.</p>
+
+  <h2>5. How we use information</h2>
+  <ul>
+    <li>To run the game and keep your progress,</li>
+    <li>To show ads and deliver purchases,</li>
+    <li>To find bugs and improve the game.</li>
+  </ul>
+  <p>We do not sell your personal information.</p>
+
+  <h2>6. Retention and deletion</h2>
+  <p>Data on your device is deleted when you uninstall the game. To ask us to delete your cloud save or analytics data, email us. Because we don't know who you are, please include the player ID shown at the bottom of the game's <em>Settings</em> screen. We will handle your request within a reasonable time.</p>
+
+  <h2>7. Children</h2>
+  <p>The game is suitable for players of all ages but is not specifically directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe this has happened, contact us and we will delete it.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct or delete your data and to object to its processing. To exercise these rights, contact us at the address below.</p>
+
+  <h2>9. Changes</h2>
+  <p>We may update this policy from time to time. The current version is always on this page, and the "Last updated" date will change.</p>
+
+  <h2>10. Contact</h2>
+  <div class="contact">D&amp;S Co. · Türkiye<br>Email: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
+</div>
 </main>
-<footer>© 2026 D&amp;S Co.</footer>
+
+<footer><a href="./" style="color:inherit">D&amp;S Co.</a> · © 2026</footer>
+
 <script>
-  var en = new URLSearchParams(location.search).get('lang') === 'en' || (!location.search && (navigator.language||'').toLowerCase().indexOf('tr') !== 0);
-  document.getElementById('tr').hidden = en; document.getElementById('en').hidden = !en;
-  document.getElementById(en ? 'ben' : 'btr').className = 'on';
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function set(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === lang ? 'true' : 'false'); });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+    var q = location.search.match(/lang=(tr|en)/);
+    var nav = (navigator.language || 'tr').toLowerCase();
+    set(q ? q[1] : (nav.indexOf('tr') === 0 ? 'tr' : 'en'));
+  })();
 </script>
 </body>
 </html>
