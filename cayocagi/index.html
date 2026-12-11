@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çay Ocağı · D&amp;S Co.</title>
+<meta name="description" content="Çay Ocağı: Türk çayı kültüründen ilham alan rahatlatıcı bir bardak sıralama bulmacası. / A cozy Turkish tea glass-sort puzzle.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="Çay Ocağı · D&S Co.">
+<meta property="og:description" content="Bardağa dokun, dök, sırala. 150 bölüm, Günün Çayı ve bitmeyen Usta modu.">
+<meta property="og:image" content="img/kapak.jpg">
+<style>
+  :root {
+    --green: #17302A; --green-2: #1F3D35; --panel: #24453C; --cream: #F7EEDC; --cream-dark: #E6D8BC;
+    --gold: #E9B44C; --red: #B8341E; --red-dark: #7E1F12; --ink: #3B2416; --ink-soft: #6E5A45;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--green); color: var(--cream); font: 17px/1.6 "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--gold); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .brand { font-weight: 900; letter-spacing: .12em; color: var(--gold); text-decoration: none; font-size: 15px; }
+  .lang { display: inline-flex; background: var(--panel); border-radius: 999px; padding: 4px; }
+  .lang button { border: 0; background: transparent; color: var(--cream); font: inherit; font-size: 14px; font-weight: 800; padding: 6px 16px; border-radius: 999px; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--red); color: #fff; }
+
+  .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; align-items: center; padding: 28px 0 64px; }
+  .hero img.shot { width: 100%; max-width: 340px; justify-self: center; border-radius: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 6px rgba(233,180,76,.18); }
+  .appicon { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+  h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.05; margin: 18px 0 8px; }
+  .sub { color: var(--gold); font-style: italic; font-weight: 800; margin: 0 0 16px; font-size: 20px; }
+  .lead { color: var(--cream-dark); font-size: 19px; max-width: 520px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .badge { display: inline-flex; align-items: center; gap: 10px; background: var(--cream); color: var(--ink); border-radius: 16px; padding: 12px 20px; font-weight: 900; text-decoration: none; box-shadow: 0 6px 0 var(--red-dark); }
+  .badge small { display: block; font-weight: 700; color: var(--ink-soft); font-size: 12px; line-height: 1; }
+  .badge.soon { opacity: .8; cursor: default; }
+
+  section.features { background: var(--cream); color: var(--ink); border-radius: 32px; padding: 46px clamp(22px, 5vw, 54px); margin-bottom: 40px; }
+  section.features h2 { margin: 0 0 24px; color: var(--red-dark); font-size: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; color: var(--ink); }
+  .card p { margin: 0; color: var(--ink-soft); }
+  .card a { color: var(--red); }
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 56px; }
+  .gallery img { width: 100%; border-radius: 20px; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+
+  footer { border-top: 1px solid rgba(247,238,220,.14); padding: 28px 0 44px; color: var(--cream-dark); font-size: 15px; display: flex; flex-wrap: wrap; gap: 14px 28px; justify-content: space-between; }
+  footer a { color: var(--cream); }
+
+  [data-lang] { display: none !important; }
+  body.tr [data-lang="tr"], body.en [data-lang="en"] { display: revert !important; }
+  body.tr .badge small[data-lang="tr"], body.en .badge small[data-lang="en"] { display: block !important; }
+
+  @media (max-width: 780px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 8px; }
+    .hero img.shot { max-width: 280px; order: -1; }
+    .grid, .gallery { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body class="tr">
+<div class="wrap">
+  <nav>
+    <a class="brand" href="../">← D&amp;S CO.</a>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-set="tr" aria-pressed="true">TR</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <img class="appicon" src="icon.png" alt="Çay Ocağı">
+      <h1>Çay Ocağı</h1>
+      <p class="sub" data-lang="tr">Rahatlatan çay bulmacası</p>
+      <p class="sub" data-lang="en">A cozy Turkish tea puzzle</p>
+      <p class="lead" data-lang="tr">Bir bardağa dokun, sonra diğerine dokunarak dök. Her bardağı tek çeşit çayla doldur: açık çay, demli, tavşan kanı, elma, ıhlamur, adaçayı, kuşburnu, sahlep ve daha fazlası.</p>
+      <p class="lead" data-lang="en">Tap a glass, then another to pour. Fill every glass with a single kind of tea: light, strong, "rabbit's blood", apple, linden, sage, rosehip, salep and more.</p>
+      <div class="badges">
+        <span class="badge soon"><span><small data-lang="tr">Yakında</small><small data-lang="en">Coming soon</small>App Store</span></span>
+        <span class="badge soon"><span><small data-lang="tr">Yakında</small><small data-lang="en">Coming soon</small>Google Play</span></span>
+      </div>
+    </div>
+    <img class="shot" src="img/ana.jpg" alt="">
+  </div>
+
+  <section class="features">
+    <h2 data-lang="tr">Çayını koy, arkana yaslan</h2>
+    <h2 data-lang="en">Pour a tea, sit back</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 data-lang="tr">150 el yapımı bölüm</h3><h3 data-lang="en">150 handmade levels</h3>
+        <p data-lang="tr">Her 5 bölümde bir zor bölüm, sonrasında bitmeyen Usta modu. Takılırsan geri al, ipucu ve +1 bardak yanında.</p>
+        <p data-lang="en">A hard level every 5 levels, then an endless Master mode. Stuck? Undo, hints and +1 glass are there for you.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="tr">Yeni mekanikler</h3><h3 data-lang="en">New twists</h3>
+        <p data-lang="tr">Buğulu bardaklar, demleme (demli çay + sıcak su = tavşan kanı), şeker küpleri ve kapaklı bardaklar.</p>
+        <p data-lang="en">Misty glasses, brewing (strong tea + hot water = "rabbit's blood"), sugar cubes and lidded glasses.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="tr">Günün Çayı ve koleksiyon</h3><h3 data-lang="en">Tea of the Day and collection</h3>
+        <p data-lang="tr">Her gün yeni bir bulmaca ve seri ödülleri. Altın yaldızlı bardaklar ve çini tabaklarla çay ocağını süsle.</p>
+        <p data-lang="en">A new puzzle every day with streak rewards. Decorate your tea house with gilded glasses and tile saucers.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="gallery">
+    <img src="img/bugu.jpg" alt="">
+    <img src="img/demle.jpg" alt="">
+    <img src="img/koleksiyon.jpg" alt="">
+  </div>
+
+  <section class="features" id="destek">
+    <h2 data-lang="tr">Destek</h2><h2 data-lang="en">Support</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 data-lang="tr">Bize yazın</h3><h3 data-lang="en">Write to us</h3>
+        <p data-lang="tr"><a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a> — genellikle 2 iş günü içinde yanıt veririz. <a href="support.html">Sık sorulanlar</a></p>
+        <p data-lang="en"><a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a> — we usually reply within 2 business days. <a href="support.html">FAQ</a></p>
+      </div>
+      <div class="card">
+        <h3 data-lang="tr">Reklamlar</h3><h3 data-lang="en">Ads</h3>
+        <p data-lang="tr">Oyun ücretsizdir ve reklam içerir. Bölüm arası reklamlar tek seferlik "Reklamları Kaldır" satın alımıyla kaldırılabilir.</p>
+        <p data-lang="en">The game is free and contains ads. Ads between levels can be removed with a one-time "Remove Ads" purchase.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="tr">Gizlilik</h3><h3 data-lang="en">Privacy</h3>
+        <p data-lang="tr">Hesap gerekmez, internetsiz oynanır. Ayrıntılar: <a href="privacy.html">Gizlilik Politikası</a>.</p>
+        <p data-lang="en">No account needed, plays offline. Details: <a href="privacy.html?lang=en">Privacy Policy</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 D&amp;S Co. · Türkiye</span>
+    <span>
+      <a href="privacy.html" data-lang="tr">Gizlilik Politikası</a><a href="privacy.html?lang=en" data-lang="en">Privacy Policy</a>
+      &nbsp;·&nbsp; <a href="support.html" data-lang="tr">Destek</a><a href="support.html" data-lang="en">Support</a>
+      &nbsp;·&nbsp; <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a>
+    </span>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function set(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === lang ? 'true' : 'false'); });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+    var q = location.search.match(/lang=(tr|en)/);
+    var nav = (navigator.language || 'tr').toLowerCase();
+    set(q ? q[1] : (nav.indexOf('tr') === 0 ? 'tr' : 'en'));
+  })();
+</script>
+</body>
+</html>
