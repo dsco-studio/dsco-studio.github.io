@@ -3,29 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="icon.png">
-<title>Çay Ocağı – Gizlilik Politikası / Privacy Policy</title>
-<style>
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7eedc;color:#3b2416;line-height:1.6}
-  header{background:#17302a;color:#f7eedc;padding:28px 20px;text-align:center}
-  header h1{margin:0;font-size:28px;letter-spacing:.5px}
-  header p{margin:6px 0 0;opacity:.8}
-  main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
-  .lang{display:flex;gap:8px;justify-content:center;margin:0 0 20px}
-  .lang a{padding:6px 14px;border-radius:999px;background:#e8d9bc;color:#3b2416;text-decoration:none;font-weight:600}
-  .lang a.on{background:#b8341e;color:#fff}
-  h2{color:#7e1f12;margin-top:28px}
-  section[hidden]{display:none}
-  ul{padding-left:20px}
-  footer{text-align:center;font-size:14px;opacity:.7;padding:20px}
-</style>
+<title>Gizlilik Politikası — Çay Ocağı</title>
+<meta name="theme-color" content="#0E1838">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
-<header><img src="icon.png" alt="" width="84" height="84" style="border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.4);display:block;margin:0 auto 10px"><h1>Çay Ocağı</h1><p>D&amp;S Co.</p></header>
-<main>
-<div class="lang"><a href="?lang=tr" id="btr">Türkçe</a><a href="?lang=en" id="ben">English</a></div>
+<body class="tr" data-title-tr="Gizlilik Politikası — Çay Ocağı" data-title-en="Privacy Policy — Çay Ocağı">
 
-<section id="tr">
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/amblem.webp" alt=""><span><b>D&amp;S Co.</b><small>GAME STUDIO</small></span></a>
+    <nav class="menu">
+      <a class="hide-sm" href="./"><span data-lang="tr">Çay Ocağı</span><span data-lang="en">Çay Ocağı</span></a>
+      <div class="lang" role="group" aria-label="Dil / Language">
+        <button type="button" data-set="tr" aria-pressed="true">TR</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="doc-head">
+  <img class="icon" src="icon.png" alt="">
+  <h1><span data-lang="tr">Çay Ocağı · Gizlilik Politikası</span><span data-lang="en">Çay Ocağı · Privacy Policy</span></h1>
+  <p><span data-lang="tr">D&amp;S Co.</span><span data-lang="en">D&amp;S Co.</span></p>
+</div>
+
+<main class="doc">
+<div data-lang="tr">
 <h2>Gizlilik Politikası</h2>
 <p><em>Son güncelleme: 7 Aralık 2026</em></p>
 <p>Bu politika, D&amp;S Co. (Serkan Karahan) tarafından geliştirilen <strong>Çay Ocağı</strong> mobil oyunu için geçerlidir.</p>
@@ -53,7 +59,7 @@
 <p>Bu politika değişirse güncel hâli bu sayfada yayımlanır.</p>
 <h3>İletişim</h3>
 <p>Sorularınız için: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
-</section>
+</div>
 
 <section id="en" hidden>
 <h2>Privacy Policy</h2>
@@ -83,13 +89,16 @@
 <p>If this policy changes, the updated version will be published on this page.</p>
 <h3>Contact</h3>
 <p>Questions: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></p>
-</section>
+</div>
 </main>
-<footer>© 2026 D&amp;S Co.</footer>
-<script>
-  var en = new URLSearchParams(location.search).get('lang') === 'en' || (!location.search && (navigator.language||'').toLowerCase().indexOf('tr') !== 0);
-  document.getElementById('tr').hidden = en; document.getElementById('en').hidden = !en;
-  document.getElementById(en ? 'ben' : 'btr').className = 'on';
-</script>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span>© <span data-year>2026</span> D&amp;S Co. · Türkiye</span></div>
+    <div><a href="./"><span data-lang="tr">Çay Ocağı</span><span data-lang="en">Çay Ocağı</span></a><a href="privacy.html"><span data-lang="tr">Gizlilik politikası</span><span data-lang="en">Privacy policy</span></a></div>
+    <div><a href="../">D&amp;S Co.</a></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
 </body>
 </html>

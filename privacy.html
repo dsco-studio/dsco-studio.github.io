@@ -3,63 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası · Privacy Policy — Dedemin Deposu</title>
-<link rel="icon" href="img/favicon.png">
-<meta name="description" content="Dedemin Deposu gizlilik politikası / privacy policy — D&S Co.">
-<style>
-  :root {
-    --walnut: #2B1D14; --panel: #4A3122; --cream: #F6EBD9; --cream-dark: #E9DABF;
-    --copper: #C7773A; --copper-dark: #8A4A1F; --gold: #F2B53A; --ink: #3A271B; --ink-soft: #6E5A45;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0; background: var(--walnut); color: var(--ink);
-    font: 17px/1.65 "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
-  }
-  header { padding: 40px 20px 28px; text-align: center; color: var(--cream); }
-  header .studio { color: var(--gold); letter-spacing: .14em; font-size: 13px; font-weight: 800; text-transform: uppercase; }
-  header h1 { margin: 10px 0 6px; font-size: clamp(26px, 5vw, 38px); line-height: 1.2; }
-  header p { margin: 0; color: var(--cream-dark); opacity: .85; }
-  .lang { display: inline-flex; margin-top: 22px; background: var(--panel); border-radius: 999px; padding: 4px; }
-  .lang button {
-    border: 0; background: transparent; color: var(--cream); font: inherit; font-weight: 800;
-    padding: 8px 20px; border-radius: 999px; cursor: pointer;
-  }
-  .lang button[aria-pressed="true"] { background: var(--copper); color: #fff; }
-  main {
-    max-width: 760px; margin: 0 auto 48px; background: var(--cream); border-radius: 22px;
-    padding: clamp(22px, 5vw, 48px); box-shadow: 0 10px 0 #C7B08C;
-  }
-  h2 { color: var(--copper-dark); font-size: 21px; margin: 32px 0 8px; }
-  h2:first-of-type { margin-top: 0; }
-  p, li { color: var(--ink); }
-  ul { padding-left: 22px; }
-  li { margin: 6px 0; }
-  .muted { color: var(--ink-soft); font-size: 15px; }
-  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--cream-dark); }
-  th { color: var(--copper-dark); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
-  a { color: var(--copper-dark); }
-  .contact { background: #fff8ec; border-radius: 14px; padding: 14px 18px; margin-top: 10px; }
-  footer { text-align: center; color: var(--cream-dark); opacity: .7; font-size: 14px; padding: 0 20px 40px; }
-  [data-lang] { display: none; }
-  body.tr [data-lang="tr"], body.en [data-lang="en"] { display: block; }
-  @media (max-width: 560px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: 4px 0; } tr { border-bottom: 1px solid var(--cream-dark); padding: 10px 0; } }
-</style>
+<title>Gizlilik Politikası — Dedemin Deposu</title>
+<meta name="theme-color" content="#0E1838">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="tr">
-<header>
-  <div class="studio">D&amp;S Co.</div>
-  <h1><span data-lang="tr">Dedemin Deposu · Gizlilik Politikası</span><span data-lang="en">Dedemin Deposu · Privacy Policy</span></h1>
-  <p><span data-lang="tr">Son güncelleme: 11 Aralık 2026</span><span data-lang="en">Last updated: December 11, 2026</span></p>
-  <div class="lang" role="group" aria-label="Dil / Language">
-    <button type="button" data-set="tr" aria-pressed="true">Türkçe</button>
-    <button type="button" data-set="en" aria-pressed="false">English</button>
+<body class="tr" data-title-tr="Gizlilik Politikası — Dedemin Deposu" data-title-en="Privacy Policy — Dedemin Deposu">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href=""><img src="assets/img/amblem.webp" alt=""><span><b>D&amp;S Co.</b><small>GAME STUDIO</small></span></a>
+    <nav class="menu">
+      <a class="hide-sm" href="dedemindeposu/"><span data-lang="tr">Dedemin Deposu</span><span data-lang="en">Dedemin Deposu</span></a>
+      <div class="lang" role="group" aria-label="Dil / Language">
+        <button type="button" data-set="tr" aria-pressed="true">TR</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
   </div>
 </header>
 
-<main>
+<div class="doc-head">
+  <img class="icon" src="img/icon.png" alt="">
+  <h1><span data-lang="tr">Dedemin Deposu · Gizlilik Politikası</span><span data-lang="en">Dedemin Deposu · Privacy Policy</span></h1>
+  <p><span data-lang="tr">Son güncelleme: 11 Aralık 2026</span><span data-lang="en">Last updated: December 11, 2026</span></p>
+</div>
+
+<main class="doc">
 <!-- ======================= TÜRKÇE ======================= -->
 <div data-lang="tr">
   <p>Bu politika, D&amp;S Co. tarafından geliştirilen <strong>Dedemin Deposu</strong> mobil oyununun ("oyun") hangi bilgileri topladığını, bunları nasıl kullandığını ve hangi seçeneklere sahip olduğunu açıklar. Oyunu oynamak için hesap açmanız, adınızı ya da e-posta adresinizi vermeniz gerekmez.</p>
@@ -102,7 +73,7 @@
   <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yer alır ve "Son güncelleme" tarihi değişir.</p>
 
   <h2>9. İletişim</h2>
-  <div class="contact">D&amp;S Co. · Türkiye<br>E-posta: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
+  <div class="box">D&amp;S Co. · Türkiye<br>E-posta: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
 </div>
 
 <!-- ======================= ENGLISH ======================= -->
@@ -147,25 +118,17 @@
   <p>We may update this policy from time to time. The current version is always on this page, and the "Last updated" date will change.</p>
 
   <h2>9. Contact</h2>
-  <div class="contact">D&amp;S Co. · Türkiye<br>Email: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
+  <div class="box">D&amp;S Co. · Türkiye<br>Email: <a href="mailto:dsco.studio@icloud.com">dsco.studio@icloud.com</a></div>
 </div>
 </main>
 
-<footer><a href="./" style="color:inherit">D&amp;S Co.</a> · © 2026</footer>
-
-<script>
-  (function () {
-    var buttons = document.querySelectorAll('.lang button');
-    function set(lang) {
-      document.body.className = lang;
-      document.documentElement.lang = lang;
-      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === lang ? 'true' : 'false'); });
-    }
-    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
-    var q = location.search.match(/lang=(tr|en)/);
-    var nav = (navigator.language || 'tr').toLowerCase();
-    set(q ? q[1] : (nav.indexOf('tr') === 0 ? 'tr' : 'en'));
-  })();
-</script>
+<footer class="site">
+  <div class="wrap">
+    <div><span>© <span data-year>2026</span> D&amp;S Co. · Türkiye</span></div>
+    <div><a href="dedemindeposu/"><span data-lang="tr">Dedemin Deposu</span><span data-lang="en">Dedemin Deposu</span></a><a href="privacy.html"><span data-lang="tr">Gizlilik politikası</span><span data-lang="en">Privacy policy</span></a></div>
+    <div><a href="">D&amp;S Co.</a></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
