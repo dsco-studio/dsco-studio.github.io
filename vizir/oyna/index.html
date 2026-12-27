@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="tr">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Vızır: Kelime Uçuşu</title>
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
-    <link rel="stylesheet" href="TemplateData/style.css">
+    <title>Vızır: Kelime Uçuşu</title><script>var EN=(new URLSearchParams(location.search).get("dil")||navigator.language||"en").slice(0,2)!="tr";if(EN){document.title="Winged Words";document.documentElement.lang="en"}</script>
+    <link rel="shortcut icon" href="../../deneme3/yeni/vz/TemplateData/favicon.ico">
+    <link rel="stylesheet" href="../../deneme3/yeni/vz/TemplateData/style.css">
   <style id="co-tam-ekran">
 html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
 #unity-container{position:fixed!important;top:0!important;left:50%!important;transform:translateX(-50%)!important;
@@ -17,8 +17,10 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
 #unity-canvas{width:100%!important;height:100%!important;background:#bfe3f5}
 #unity-footer{display:none!important}
 </style>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="apple-touch-icon" href="../../deneme3/yeni/vz/ikon.png">
+<style>#yuk{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:max(5.2vh,env(safe-area-inset-bottom));background:#dff0b8 url(../../deneme3/yeni/vz/acilis.jpg) center/cover no-repeat;color:#fff;text-shadow:0 1px 4px #000a;font:700 15px -apple-system,system-ui,sans-serif;transition:opacity .5s}#yuk i{display:block;width:210px;height:9px;border-radius:5px;background:#0006;overflow:hidden;margin-bottom:9px;box-shadow:0 1px 4px #0006}#yuk b{display:block;height:100%;width:0;background:#fff;border-radius:5px}#unity-loading-container{opacity:0!important}canvas{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}</style>
 </head>
-  <body>
+  <body><div id="yuk"><i><b></b></i><span>Yükleniyor</span></div><script>if(EN)document.querySelector("#yuk span").textContent="Loading"</script>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
@@ -67,14 +69,14 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
         updateBannerVisibility();
       }
 
-      var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebGL.loader.js?v=147";
+      var buildUrl = "../../deneme3/yeni/vz/Build";
+      var loaderUrl = buildUrl + "/WebGL.loader.js?v=301";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebGL.data?v=147",
-        frameworkUrl: buildUrl + "/WebGL.framework.js?v=147",
-        codeUrl: buildUrl + "/WebGL.wasm?v=147",
-        streamingAssetsUrl: "StreamingAssets",
+        dataUrl: buildUrl + "/WebGL.data?v=301",
+        frameworkUrl: buildUrl + "/WebGL.framework.js?v=301",
+        codeUrl: buildUrl + "/WebGL.wasm?v=301",
+        streamingAssetsUrl: "../../deneme3/yeni/vz/StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
         // you can pass fullscreenElementID: "my-unity-fullscreen-container-id", in this configuration field to
@@ -83,7 +85,7 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
 
         companyName: "D_S Co.",
         productName: "Vizir",
-        productVersion: "1.1.0",
+        productVersion: "2.0.2",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -121,7 +123,7 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        config.devicePixelRatio = Math.min(2, window.devicePixelRatio || 1);
 
 
       } else {
@@ -139,6 +141,7 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
         const progressBarFull = document.querySelector("#unity-progress-bar-full");
 
         createUnityInstance(canvas, config, (progress) => {
+          { const p=Math.min(1,progress/.9); document.querySelector("#yuk b").style.width=100*p+"%"; document.querySelector("#yuk span").textContent=p<1?(EN?"Loading "+Math.round(100*p)+"%":"Yükleniyor %"+Math.round(100*p)):(EN?"Getting ready":"Hazırlanıyor"); }
           if (progress < 1) {
             loadingContainer.style.display = "block";
             progressBarFull.style.width = 100 * progress + "%";
@@ -146,6 +149,7 @@ html,body{margin:0;height:100%;background:#bfe3f5;overflow:hidden}
             loadingContainer.style.display = "none";
           }
         }).then((unityInstance) => {
+                const y=document.querySelector("#yuk"); y.style.opacity=0; setTimeout(()=>y.remove(),600);
                 document.querySelector("#unity-fullscreen-button").onclick = () => {
                   unityInstance.SetFullscreen(1);
                 };
