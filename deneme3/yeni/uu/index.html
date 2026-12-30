@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Üçte Üç 2.0.2</title>
+    <title>Üçte Üç 2.0.4</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   <style id="co-tam-ekran">
@@ -70,12 +70,12 @@ html,body{margin:0;height:100%;background:#2a1a10;overflow:hidden}
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebGL.loader.js?v=299";
+      var loaderUrl = buildUrl + "/WebGL.loader.js?v=355";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebGL.data?v=299",
-        frameworkUrl: buildUrl + "/WebGL.framework.js?v=299",
-        codeUrl: buildUrl + "/WebGL.wasm?v=299",
+        dataUrl: buildUrl + "/WebGL.data?v=355",
+        frameworkUrl: buildUrl + "/WebGL.framework.js?v=355",
+        codeUrl: buildUrl + "/WebGL.wasm?v=355",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -85,7 +85,7 @@ html,body{margin:0;height:100%;background:#2a1a10;overflow:hidden}
 
         companyName: "D_S Co.",
         productName: "Ucte Uc",
-        productVersion: "2.0.2",
+        productVersion: "2.0.4",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -150,6 +150,7 @@ html,body{margin:0;height:100%;background:#2a1a10;overflow:hidden}
           }
         }).then((unityInstance) => {
                 const y=document.querySelector("#yuk"); y.style.opacity=0; setTimeout(()=>y.remove(),600);
+                const h=decodeURIComponent(location.hash.slice(1)); if(h) setTimeout(()=>{ for(const k of h.split(";")) unityInstance.SendMessage("Sinama","Komut",k); },8000);      // ?test=1#temiz;bolum 12
                 document.querySelector("#unity-fullscreen-button").onclick = () => {
                   unityInstance.SetFullscreen(1);
                 };
