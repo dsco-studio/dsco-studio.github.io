@@ -1,0 +1,60 @@
+{
+ "oyunlar": [
+  {
+   "k": "hali",
+   "ios": "6843465348",
+   "and": "com.dsco.dedemindeposu",
+   "i": 1,
+   "a": 1
+  },
+  {
+   "k": "cay",
+   "ios": "6844768592",
+   "and": "com.dsco.cayocagi",
+   "i": 1,
+   "a": 1
+  },
+  {
+   "k": "uu",
+   "ios": "6850544866",
+   "and": "com.dsco.ucteuc",
+   "i": 1,
+   "a": 0
+  },
+  {
+   "k": "lk",
+   "ios": "6848848243",
+   "and": "com.dsco.lokumustasi",
+   "i": 1,
+   "a": 0
+  },
+  {
+   "k": "pt",
+   "ios": "6850791064",
+   "and": "com.dsco.pativapuru",
+   "i": 1,
+   "a": 0
+  },
+  {
+   "k": "vz",
+   "ios": "6850545342",
+   "and": "com.dsco.vizir",
+   "i": 1,
+   "a": 0
+  },
+  {
+   "k": "mg",
+   "ios": "6852670935",
+   "and": "com.dsco.misafir",
+   "i": 0,
+   "a": 0
+  },
+  {
+   "k": "tt",
+   "ios": "6854098559",
+   "and": "com.dsco.tikirtikir",
+   "i": 0,
+   "a": 0
+  }
+ ]
+}
